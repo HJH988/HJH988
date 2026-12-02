@@ -2,59 +2,40 @@
 
 A collection of projects, experiments and things I've been learning along the way.
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
 **Languages**
-- Go
-- Python
-- JavaScript
-- SQL
 
-**Frontend**
-- React.js
-- Tailwind CSS
-- HTML & CSS
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Backend**
-- Go (Gin)
-- Node.js
-- Express.js
-- REST APIs
+**Frameworks & Libraries**
 
-**Databases**
-- PostgreSQL
-- MySQL
-- SQLite
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-**Machine Learning & Data Science**
-- PyTorch
-- OpenCV
-- NumPy
-- Scikit-learn
-- CNN Architectures
-- Ensemble Learning
+**Databases & Tools**
 
-**Developer Tools**
-- Git & GitHub
-- Postman
-- Figma
-- VS Code
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### 🏥 Hospital Management System
 **Go · Gin · React · Tailwind CSS · PostgreSQL**
 
-- Developed a full-stack hospital management application for managing patient records.
-- Implemented RESTful APIs for patient registration, retrieval, updating and deletion.
-- Designed a responsive dashboard with patient search and information management functionality.
-- Integrated a machine learning-based breast cancer detection module for medical image analysis.
+Full-stack application for patient record management, featuring RESTful CRUD APIs, a responsive dashboard and an integrated breast cancer detection module.
 
-### 🩺 Mammogram Classification Using Deep Learning
+### 🩺 Mammogram Classification
 **Python · PyTorch · OpenCV**
 
-- Developed a deep learning pipeline to classify mammogram images into cancer and non-cancer categories.
-- Implemented image preprocessing techniques using OpenCV, including Otsu thresholding and morphological operations.
-- Trained and compared five CNN architectures: ResNet50, DenseNet121, VGG16, ConvNeXt-Small and EfficientNetV2-S.
-- Implemented soft voting and hard voting ensemble methods to combine predictions from multiple CNN models.
-- Evaluated model performance using accuracy, precision, recall, F1-score and ROC-AUC metrics.
+Deep learning project for mammogram image classification, featuring five CNN architectures, image preprocessing techniques and soft/hard voting ensemble methods.
