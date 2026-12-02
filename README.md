@@ -6,27 +6,35 @@ A collection of projects, experiments and things I've been learning along the wa
 
 **Languages**
 - Go
-- JavaScript
 - Python
+- JavaScript
 - SQL
 
 **Frontend**
-- React
+- React.js
 - Tailwind CSS
 - HTML & CSS
 
-**Backend & Database**
-- Gin
-- PostgreSQL
+**Backend**
+- Go (Gin)
+- Node.js
+- Express.js
 - REST APIs
 
-**Machine Learning**
+**Databases**
+- PostgreSQL
+- MySQL
+- SQLite
+
+**Machine Learning & Data Science**
 - PyTorch
 - OpenCV
 - NumPy
 - Scikit-learn
+- CNN Architectures
+- Ensemble Learning
 
-**Tools**
+**Developer Tools**
 - Git & GitHub
 - Postman
 - Figma
@@ -35,14 +43,18 @@ A collection of projects, experiments and things I've been learning along the wa
 ## 🚀 Projects
 
 ### 🏥 Hospital Management System
-- Full-stack CRUD application for managing patient information.
-- Built with React, Tailwind CSS, Go (Gin) and PostgreSQL.
-- Includes patient registration, patient records and management functionality.
-- Designed with a modular structure to support future features.
+**Go · Gin · React · Tailwind CSS · PostgreSQL**
 
-### 🩺 Breast Cancer Detection
-- Machine learning project focused on breast cancer image classification.
-- Developed using Python and PyTorch.
-- Trained a deep learning model to classify medical images into two categories.
-- Explored image preprocessing, model training, validation and testing.
-- Working towards integrating the trained model into a web application.
+- Developed a full-stack hospital management application for managing patient records.
+- Implemented RESTful APIs for patient registration, retrieval, updating and deletion.
+- Designed a responsive dashboard with patient search and information management functionality.
+- Integrated a machine learning-based breast cancer detection module for medical image analysis.
+
+### 🩺 Mammogram Classification Using Deep Learning
+**Python · PyTorch · OpenCV**
+
+- Developed a deep learning pipeline to classify mammogram images into cancer and non-cancer categories.
+- Implemented image preprocessing techniques using OpenCV, including Otsu thresholding and morphological operations.
+- Trained and compared five CNN architectures: ResNet50, DenseNet121, VGG16, ConvNeXt-Small and EfficientNetV2-S.
+- Implemented soft voting and hard voting ensemble methods to combine predictions from multiple CNN models.
+- Evaluated model performance using accuracy, precision, recall, F1-score and ROC-AUC metrics.
