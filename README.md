@@ -1,4 +1,4 @@
-# Welcome to my GitHub! 👋
+# Welcome to my GitHub!
 
 A collection of projects, experiments and things I've been learning along the way.
 
@@ -28,14 +28,14 @@ A collection of projects, experiments and things I've been learning along the wa
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🏥 Hospital Management System
 **Go · Gin · React · Tailwind CSS · PostgreSQL**
 
 Full-stack application for patient record management, featuring RESTful CRUD APIs, a responsive dashboard and an integrated breast cancer detection module.
 
-### 🩺 Mammogram Classification
+### Mammogram Classification
 **Python · PyTorch · OpenCV**
 
 Deep learning project for mammogram image classification, featuring five CNN architectures, image preprocessing techniques and soft/hard voting ensemble methods.
