@@ -2,7 +2,7 @@
 
 A collection of projects, experiments and things I've been learning along the way.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -30,7 +30,7 @@ A collection of projects, experiments and things I've been learning along the wa
 
 ## Featured Projects
 
-### 🏥 Hospital Management System
+### Hospital Management System
 **Go · Gin · React · Tailwind CSS · PostgreSQL**
 
 Full-stack application for patient record management, featuring RESTful CRUD APIs, a responsive dashboard and an integrated breast cancer detection module.
