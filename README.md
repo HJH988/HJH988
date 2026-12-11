@@ -28,6 +28,12 @@ A collection of projects, experiments and things I've been learning along the wa
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
+## Currently Learning
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+
+Currently exploring **LangChain** and building AI-powered applications, with a focus on LLM integration, AI agents and retrieval-augmented generation (RAG).
+
 ## Featured Projects
 
 ### Hospital Management System
